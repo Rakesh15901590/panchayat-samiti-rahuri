@@ -15,6 +15,8 @@ import Cashbook from './components/Cashbook';
 import GramPanchayats from './components/GramPanchayats';
 import AdminPanel from './components/AdminPanel';
 import Reports from './components/Reports';
+import AuditLogs from './components/AuditLogs';
+import CitizenView from './components/CitizenView';
 import Login from './components/Login';
 
 export default function App() {
@@ -36,6 +38,8 @@ export default function App() {
           <Route path="gps" element={<GramPanchayats />} />
           <Route path="admin" element={<AdminPanel />} />
           <Route path="reports" element={<Reports />} />
+          <Route path="audit-logs" element={<AuditLogs />} />
+          <Route path="citizen-view" element={<CitizenView />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>

@@ -10,7 +10,7 @@ interface GPProfileModalProps {
   onClose: () => void;
 }
 
-const COLORS = ['#10b981', '#f59e0b', '#ef4444'];
+const COLORS = ['#10b981', '#FF9933', '#0b3d91'];
 
 export default function GPProfileModal({ gpName, onClose }: GPProfileModalProps) {
   const { language } = useAppStore();
@@ -50,9 +50,9 @@ export default function GPProfileModal({ gpName, onClose }: GPProfileModalProps)
   ];
 
   const stats = [
-    { title: t.totalWorks, value: totalWorks, icon: Briefcase, color: 'bg-indigo-500' },
-    { title: t.approvedBudget, value: `₹ ${(totalFunds / 100000).toFixed(2)} L`, icon: IndianRupee, color: 'bg-emerald-500' },
-    { title: t.completedWorks, value: completed, icon: CheckCircle2, color: 'bg-teal-500' },
+    { title: t.totalWorks, value: totalWorks, icon: Briefcase, color: 'bg-[#FF9933]' },
+    { title: t.approvedBudget, value: `₹ ${(totalFunds / 100000).toFixed(2)} L`, icon: IndianRupee, color: 'bg-[#0b3d91]' },
+    { title: t.completedWorks, value: completed, icon: CheckCircle2, color: 'bg-emerald-500' },
     { title: t.ongoingWorks, value: ongoing, icon: Clock, color: 'bg-amber-500' },
     { title: t.pendingWorks, value: pending, icon: AlertCircle, color: 'bg-rose-500' },
   ];
@@ -122,11 +122,11 @@ export default function GPProfileModal({ gpName, onClose }: GPProfileModalProps)
               <div className="mt-6">
                 <div className="flex justify-between text-sm font-medium mb-2">
                   <span className="text-slate-600">Utilization Progress</span>
-                  <span className="text-[#0b3d91]">{utilizationPercentage}%</span>
+                  <span className="text-[#FF9933]">{utilizationPercentage}%</span>
                 </div>
                 <div className="w-full bg-slate-200 rounded-full h-3">
                   <div 
-                    className="bg-[#0b3d91] h-3 rounded-full transition-all duration-500" 
+                    className="bg-[#FF9933] h-3 rounded-full transition-all duration-500" 
                     style={{ width: `${utilizationPercentage}%` }}
                   ></div>
                 </div>

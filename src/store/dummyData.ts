@@ -46,6 +46,8 @@ export const dummyJanSuvidhaWorks = [
   { id: "JS-028", gpName: "Bramhangaon Bhand", workName: "मौजे ब्राम्हणगाव भांड ता.राहुरी येथे स्मशानभुमी विकास करणे.", year: "2023-24", approvedAmount: 700000, status: "Completed", remarks: "काम पूर्ण" },
   { id: "JS-029", gpName: "Rampur", workName: "मौजे रामपुर ता.राहुरी येथे स्मशानभुमी विकास करणे.", year: "2023-24", approvedAmount: 1000000, status: "Completed", remarks: "काम पूर्ण" },
   { id: "JS-030", gpName: "Mahegaon", workName: "मौजे माहेगाव ता.राहुरी येथे स्मशानभुमी विकास करणे.", year: "2023-24", approvedAmount: 1000000, status: "Completed", remarks: "काम पूर्ण" },
+  { id: "JS-031", gpName: "Manjari", workName: "मौजे मांजरी ता.राहुरी येथे स्मशानभुमी विकास करणे", year: "2023-24", approvedAmount: 800000, status: "Ongoing", remarks: "काम प्रगतीत" },
+  { id: "JS-032", gpName: "Manori", workName: "मौजे मानोरी ता.राहुरी येथे ग्रामपंचायत कार्यालय बांधणे", year: "2023-24", approvedAmount: 900000, status: "Ongoing", remarks: "काम प्रगतीत" },
 ];
 
 export const dummyNagariSuvidhaWorks = [
